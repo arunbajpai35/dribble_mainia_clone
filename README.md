@@ -1,37 +1,16 @@
-# Dribble-mania
-💻 dribbble ( clone ) 
+# dribble-mania
 
+react clone of [dribbble](https://dribbble.com), built as a frontend practice project. uses `json-server` for a fake api so the whole thing runs locally without a backend.
 
+## stack
 
-## Overview
+react 18 · redux · chakra ui · react-router · axios · json-server (mock api)
 
-This project is a clone of the popular website, dribbble . It functions similarly to the original platform, allowing users to create accounts, watch the themes and logos, and leave feedback for mentors. The website features various categories for themes, logos ,web design, and more.
+## run
 
-## How to run this project
+```bash
+npm install
+npm start
+```
 
-- `npm install` #installing the required dependencies
-- `npm start` #start local server
-
-## Features
-
-- Secure user authentication and authorization
-- Categories for organizing products
-- Listing creation for  including descriptions, images, on admin page
-- Checkout page for products
-- Sort by ratings
-- Filter by username
-- Multiple filters functionality
--  Proceed to single production description
--  checkout functionality
-
-## Technologies Used
-
-- `HTML`
-- `CSS`
-- `Javascript`
-- `React`
-- `Redux`
-- `Chakra UI`
-- - `React Router`
-
-
+opens http://localhost:3000. start `json-server` separately if you want the api: `npx json-server --watch db.json --port 8080`.
